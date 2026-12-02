@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.StreamingRemoteCompanion" parent="@style/Theme.Leanback" />
+</resources>
